@@ -49,3 +49,4 @@ details.more{margin:var(--s5) 0;background:var(--sandal);border-radius:var(--r);
 .tile b,.tile span,.vdoor,.group{overflow-wrap:anywhere}.tile b{line-height:1.4}
 main span.te,main span.en,main b{white-space:normal}
 .gi{width:56px;height:56px;margin:0 auto 4px;display:block;color:var(--copper);--ic2:#f3a43a;--ic3:#fff0d2}.vhead .gi{width:72px;height:72px}.tile .gi{max-width:64px}
+.chiprow.five{grid-template-columns:repeat(5,minmax(0,1fr))}@media(max-width:700px){.chiprow.five{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}}
