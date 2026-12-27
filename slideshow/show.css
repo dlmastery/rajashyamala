@@ -93,7 +93,12 @@ position:fixed;inset:0;z-index:2147483647;isolation:isolate;display:grid;grid-te
 .ts-root .ts-scroll{flex:1;overflow:auto;touch-action:none}
 .ts-root .ts-zoom-image{display:block;max-width:none;margin:auto;cursor:grab}
 
+.ts-root .ts-t-arch.ts-wide{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:2cqh 2cqw}
+.ts-root .ts-t-arch.ts-wide .ts-arch{width:auto;height:min(84cqh,40cqw)}
+.ts-root .ts-wide .ts-halo{width:135%}
 @container (max-aspect-ratio:1/1){
+ .ts-root .ts-t-arch.ts-wide{grid-template-columns:minmax(0,1fr)}
+ .ts-root .ts-t-arch.ts-wide .ts-arch{width:auto;height:min(44cqh,69cqw)}
  .ts-root .ts-t-arch{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:center;justify-items:center;text-align:center;gap:2cqh}
  .ts-root .ts-t-arch .ts-figure{order:-1;height:auto}
  .ts-root .ts-t-arch .ts-panel{align-items:center;gap:1.6cqh}
