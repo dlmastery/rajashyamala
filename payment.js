@@ -1,0 +1,1 @@
+window.PAYMENT={upi_id:'',payee_name:'',qr:'',abroad_te:'విదేశాల నుంచి చెల్లించేవారికి నిశాంత్ గారు ట్రస్ట్ వివరాలను వాట్సాప్‌లో పంపుతారు.',abroad_en:'For payments from abroad, Nishant garu sends the trust’s details on WhatsApp.'};
