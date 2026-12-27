@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const slides = [{"id":"welcome","href":"#/temple","te":{"title":"శ్రీ మాతంగి రాజశ్యామల ఆలయం","line":"శాంతి నగర్, నర్సంపేటలోని ఈ పవిత్ర సన్నిధికి హృదయపూర్వక స్వాగతం.","btn":"ఆలయం చూడండి"},"en":{"title":"Welcome to the Temple","line":"Welcome to our peaceful temple in Shanti Nagar, Narsampet.","btn":"Visit Temple Page"},"type":"photo","img":"img/welcome.webp","size":[720,960],"focus":"50% 35%"},{"id":"matangi","href":"#/temple","te":{"title":"శ్రీ మాతంగి రాజశ్యామల","line":"జ్ఞానం, వాక్కు, సంగీత కళల తల్లి, దశమహావిద్యల్లో తొమ్మిదవ రూపం.","btn":"ఆలయ దేవతలు"},"en":{"title":"Goddess Matangi Rajashyamala","line":"Mother of knowledge, speech, and the arts; ninth of the Mahavidyas.","btn":"See Our Deities"},"type":"photo","img":"img/matangi.webp","size":[720,960],"focus":"50% 30%"},{"id":"linga","href":"#/temple","te":{"title":"శ్రీ నాగ అమృత లింగేశ్వరుడు","line":"శివుని అమృతమయ లింగ రూపం, ఈ పవిత్ర క్షేత్ర పాలకుడు.","btn":"ఆలయ దేవతలు"},"en":{"title":"Lord Naga Amruta Lingeshwara","line":"Lord Shiva in his nectar form, gentle guardian of this sacred place.","btn":"See Our Deities"},"type":"photo","img":"img/linga.webp","size":[940,1400],"focus":"50% 40%"},{"id":"deities","href":"#/temple","te":{"title":"ఒకే సన్నిధి, ఒకే అనుగ్రహం","line":"అమ్మవారు, స్వామివారు కలిసి భక్తులకు శాంతి, కరుణాశీస్సులు అందిస్తారు.","btn":"దర్శనం చూడండి"},"en":{"title":"Together, One Blessing","line":"Goddess Matangi and Lord Lingeshwara sit together, offering one gentle blessing.","btn":"Open Darshan Page"},"type":"poster","img":{"te":"img/deities_te.webp","en":"img/deities_en.webp"},"size":[1792,1008]},{"id":"dream","href":"#/temple","te":{"title":"ఒక కలగా మొదలైంది","line":"నిశాంత్ గారి కలలో వచ్చిన దైవ సంకేతంతో ఈ ఆలయం ప్రారంభమైంది.","btn":"ఆలయ కథ"},"en":{"title":"It Began With a Dream","line":"This temple began with a sacred dream of Nishant garu.","btn":"Read Temple Story"},"type":"art","img":"img/dream.webp","size":[864,1152]},{"id":"land","href":"#/temple","te":{"title":"తల్లి ఇచ్చిన పుణ్యభూమి","line":"ఆయన తల్లి గారు గోశాల స్థలాన్ని ఆలయ నిర్మాణానికి భక్తితో ఇచ్చారు.","btn":"ఆలయ కథ"},"en":{"title":"Land Given in Devotion","line":"His mother lovingly gave the goshala land to build this temple.","btn":"Read Temple Story"},"type":"art","img":"img/land.webp","size":[864,1152]},{"id":"consecration","href":"#/temple","te":{"title":"ప్రతిష్ఠాపన మహోత్సవం","line":"ఫిబ్రవరి 10–14","btn":"ప్రతిష్ఠ వివరాలు"},"en":{"title":"The Consecration","line":"10 to 14 February","btn":"Read Temple Story"},"type":"art","img":"img/consecration.webp","size":[864,1152]},{"id":"priests","href":"#/priests","te":{"title":"మా అర్చకులు","line":"ప్రధాన అర్చకులు వెంకట సత్యనారాయణ శర్మ. ఆలయ ధర్మకర్త (ట్రస్ట్ చైర్మన్), అర్చకులు నిశాంత్ శర్మ.","btn":"మా అర్చకులు"},"en":{"title":"Our Priests","line":"Head Priest Venkata Satyanarayana Sharma. Temple Chairman and Priest Nishanth Sharma.","btn":"Meet Our Priests"},"type":"photo","img":"img/priests.webp","size":[993,880]},{"id":"day","href":"#/darshan","te":{"title":"ఆలయంలో ఒక రోజు","line":"ఉదయ హారతి, వేద పారాయణం, దర్శనం, నిత్య అన్నదానం, సాయంత్ర అర్చన.","btn":"ఆలయ దర్శనం"},"en":{"title":"A Day at the Temple","line":"Morning arati, Vedic chanting, sarva darshanam, annadanam, and evening archana.","btn":"Visit Darshan Page"},"type":"photo","img":"img/day.webp","size":[940,1400]},{"id":"sevas","href":"#/sevas","te":{"title":"సేవలు, కుటుంబ సంకల్పం","line":"ప్రతి సేవా సంకల్పంలో మీ కుటుంబ సభ్యులందరి పేర్లు భక్తితో చదువుతారు.","btn":"సేవలు చూడండి"},"en":{"title":"Sevas for Every Family","line":"Across all seva groups, your whole family is named in every sankalpam.","btn":"Browse All Sevas"},"type":"art","img":"img/sevas.webp","size":[864,1152]},{"id":"homam","href":"#/sevas/homam","te":{"title":"హోమాలు, యాగాలు","line":"చండీ, మాతంగి, నవగ్రహ హోమాలలో పవిత్ర అగ్నికి ఆహుతులు సమర్పిస్తారు.","btn":"హోమాలు చూడండి"},"en":{"title":"Homams and Yagnas","line":"Sacred offerings placed into the fire with traditional Vedic chants.","btn":"See Homams Page"},"type":"art","img":"img/homam.webp","size":[864,1152]},{"id":"abhishekam","href":"#/sevas/abhishekam","te":{"title":"అభిషేకాలు, వ్రతాలు","line":"పాలు, తేనె, జలంతో అభిషేకం; కుటుంబంతో కలిసి చేసే పవిత్ర వ్రతాలు.","btn":"అభిషేకాలు చూడండి"},"en":{"title":"Abhishekams and Vrathams","line":"Sacred baths for the Lord and vows kept together by families.","btn":"See Abhishekams Page"},"type":"photo","img":"img/abhishekam.webp","size":[940,1400]},{"id":"navagraha","href":"#/sevas/graha","te":{"title":"నవగ్రహ, దోష శాంతి","line":"తొమ్మిది గ్రహాల ముందు శాంతి కోసం భక్తితో చేసే ప్రత్యేక ప్రార్థనలు.","btn":"గ్రహ శాంతి సేవలు"},"en":{"title":"Navagraha and Dosha Shanti","line":"Devotional prayers for peace offered before the nine sacred grahas.","btn":"See Graha Sevas"},"type":"art","img":"img/navagraha.webp","size":[420,666]},{"id":"jyotisha","href":"#/guide/jyotisha","te":{"title":"జ్యోతిషం, వాస్తు, రత్నాలు","line":"వెన్నంపల్లి అర్చక కుటుంబం ఇచ్చే సంప్రదాయ జ్యోతిష, వాస్తు, రత్న సలహా.","btn":"సలహాలు చూడండి"},"en":{"title":"Jyotisha, Vastu and Gemstones","line":"Traditional guidance from the Vennampally priests on jyotisha, vastu, and gemstones.","btn":"Open Guidance Page"},"type":"art","img":"img/jyotisha.webp","size":[864,1152]},{"id":"festivals","href":"#/festivals","te":{"title":"పండుగలు, గ్రహణ సేవలు","line":"నవరాత్రులు, మహాశివరాత్రి, 2 ఆగస్టు 2027 సూర్య గ్రహణ శాంతి ప్రార్థనలు.","btn":"పండుగలు చూడండి"},"en":{"title":"Festivals and Eclipses","line":"Shyamala Navaratri, Maha Shivaratri, and the 2 August 2027 solar eclipse.","btn":"See Festivals Page"},"type":"art","img":"img/festivals.webp","size":[864,1152]},{"id":"members","href":"#/members","te":{"title":"ఐదు దీపాలు, ఐదు సభ్యత్వాలు","line":"బ్రాంజ్, సిల్వర్, గోల్డ్, ప్లాటినం, టైటానియం వార్షిక సభ్యత్వాలు అందుబాటులో ఉన్నాయి.","btn":"సభ్యత్వాలు చూడండి"},"en":{"title":"Five Lamps, Five Memberships","line":"Bronze, Silver, Gold, Platinum, and Titanium annual memberships for your family.","btn":"View Memberships Page"},"type":"art","img":"img/members.webp","size":[864,1152]},{"id":"book","href":"#/sevas","te":{"title":"సేవ మీకు ఎలా చేరుతుంది","line":"ఎంచుకోండి, పేర్లు గోత్రం ఇవ్వండి, నిర్ధారణ, సేవ, వీడియో లేదా జూమ్, ప్రసాదం.","btn":"సేవ ఎంచుకోండి"},"en":{"title":"How a Seva Reaches You","line":"Choose, share names and gotra, confirm, seva, video or Zoom, prasadam.","btn":"Choose a Seva"},"type":"poster","img":{"te":"img/book_te.webp","en":"img/book_en.webp"},"size":[1792,1008]},{"id":"family","href":"#/sevas","te":{"title":"దూర ప్రాంత కుటుంబాలకు","line":"భారతదేశంలోనూ, విదేశాలలోనూ ఉన్న కుటుంబాలకు ఆలయ ప్రసాదం భక్తితో పంపుతాం.","btn":"ప్రసాదం వివరాలు"},"en":{"title":"For Families Far Away","line":"We send blessed temple prasadam to families across India and abroad.","btn":"See Prasadam Page"},"type":"poster","img":{"te":"img/family_te.webp","en":"img/family_en.webp"},"size":[1792,1008]},{"id":"world","href":"#/darshan","te":{"title":"ప్రపంచంలో ఎక్కడి నుంచైనా","line":"ప్రత్యక్ష జూమ్ లేదా ప్రైవేట్ వీడియో ద్వారా మీ కుటుంబ పూజను దర్శించండి.","btn":"లైవ్ దర్శనం"},"en":{"title":"From Anywhere in the World","line":"Join your family puja via live Zoom or receive private video.","btn":"See Live Options"},"type":"poster","img":{"te":"img/world_te.webp","en":"img/world_en.webp"},"size":[1792,1008]},{"id":"visit","href":"#/visit","te":{"title":"సందర్శన, సంప్రదింపు","line":"నిశాంత్ శర్మ, ఆలయ ధర్మకర్త (ట్రస్ట్ చైర్మన్), అర్చకులు · +91 90597 04173 · vnvkanth@gmail.com","btn":"ఆలయానికి రండి"},"en":{"title":"Visit and Contact","line":"Nishanth Sharma, Temple Chairman and Priest · +91 90597 04173 · vnvkanth@gmail.com","btn":"Visit Contact Page"},"type":"photo","img":"img/visit.webp","size":[940,1400]}];
+  const slides = [{"id":"welcome","href":"#/temple","te":{"title":"శ్రీ మాతంగి రాజశ్యామల ఆలయం","line":"శాంతి నగర్, నర్సంపేటలోని ఈ పవిత్ర సన్నిధికి హృదయపూర్వక స్వాగతం.","btn":"ఆలయం చూడండి"},"en":{"title":"Welcome to the Temple","line":"Welcome to our peaceful temple in Shanti Nagar, Narsampet.","btn":"Visit Temple Page"},"type":"photo","img":"img/welcome.webp","size":[605,796]},{"id":"matangi","href":"#/temple","te":{"title":"శ్రీ మాతంగి రాజశ్యామల","line":"జ్ఞానం, వాక్కు, సంగీత కళల తల్లి, దశమహావిద్యల్లో తొమ్మిదవ రూపం.","btn":"ఆలయ దేవతలు"},"en":{"title":"Goddess Matangi Rajashyamala","line":"Mother of knowledge, speech, and the arts; ninth of the Mahavidyas.","btn":"See Our Deities"},"type":"photo","img":"img/matangi.webp","size":[720,960],"focus":"50% 30%"},{"id":"linga","href":"#/temple","te":{"title":"శ్రీ నాగ అమృత లింగేశ్వరుడు","line":"శివుని అమృతమయ లింగ రూపం, ఈ పవిత్ర క్షేత్ర పాలకుడు.","btn":"ఆలయ దేవతలు"},"en":{"title":"Lord Naga Amruta Lingeshwara","line":"Lord Shiva in his nectar form, gentle guardian of this sacred place.","btn":"See Our Deities"},"type":"photo","img":"img/linga.webp","size":[940,1400],"focus":"50% 40%"},{"id":"deities","href":"#/temple","te":{"title":"ఒకే సన్నిధి, ఒకే అనుగ్రహం","line":"అమ్మవారు, స్వామివారు కలిసి భక్తులకు శాంతి, కరుణాశీస్సులు అందిస్తారు.","btn":"దర్శనం చూడండి"},"en":{"title":"Together, One Blessing","line":"Goddess Matangi and Lord Lingeshwara sit together, offering one gentle blessing.","btn":"Open Darshan Page"},"type":"poster","img":{"te":"img/deities_te.webp","en":"img/deities_en.webp"},"size":[1792,1008]},{"id":"dream","href":"#/temple","te":{"title":"ఒక కలగా మొదలైంది","line":"నిశాంత్ గారి కలలో వచ్చిన దైవ సంకేతంతో ఈ ఆలయం ప్రారంభమైంది.","btn":"ఆలయ కథ"},"en":{"title":"It Began With a Dream","line":"This temple began with a sacred dream of Nishant garu.","btn":"Read Temple Story"},"type":"photo","img":"img/dream.webp","size":[768,947]},{"id":"land","href":"#/temple","te":{"title":"తల్లి ఇచ్చిన పుణ్యభూమి","line":"ఆయన తల్లి గారు గోశాల స్థలాన్ని ఆలయ నిర్మాణానికి భక్తితో ఇచ్చారు.","btn":"ఆలయ కథ"},"en":{"title":"Land Given in Devotion","line":"His mother lovingly gave the goshala land to build this temple.","btn":"Read Temple Story"},"type":"art","img":"img/land.webp","size":[595,904]},{"id":"consecration","href":"#/temple","te":{"title":"ప్రతిష్ఠాపన మహోత్సవం","line":"ఫిబ్రవరి 10–14","btn":"ప్రతిష్ఠ వివరాలు"},"en":{"title":"The Consecration","line":"10 to 14 February","btn":"Read Temple Story"},"type":"art","img":"img/consecration.webp","size":[589,914]},{"id":"priests","href":"#/priests","te":{"title":"మా అర్చకులు","line":"","btn":"మా అర్చకులు"},"en":{"title":"Our Priests","line":"","btn":"Meet Our Priests"},"type":"duo","img":"img/nishant.webp","size":[993,880],"people":[{"img":"img/nishant.webp","te":"నిశాంత్ శర్మ","en":"Nishanth Sharma","rte":"ఆలయ ధర్మకర్త (ట్రస్ట్ చైర్మన్), అర్చకులు","ren":"Temple Chairman and Priest"},{"img":"img/venkat.webp","te":"వెంకట సత్యనారాయణ శర్మ","en":"Venkata Satyanarayana Sharma","rte":"ప్రధాన అర్చకులు","ren":"Head Priest"}]},{"id":"day","href":"#/darshan","te":{"title":"ఆలయంలో ఒక రోజు","line":"ఉదయ హారతి, వేద పారాయణం, దర్శనం, నిత్య అన్నదానం, సాయంత్ర అర్చన.","btn":"ఆలయ దర్శనం"},"en":{"title":"A Day at the Temple","line":"Morning arati, Vedic chanting, sarva darshanam, annadanam, and evening archana.","btn":"Visit Darshan Page"},"type":"photo","img":"img/day.webp","size":[960,1280]},{"id":"sevas","href":"#/sevas","te":{"title":"సేవలు, కుటుంబ సంకల్పం","line":"ప్రతి సేవా సంకల్పంలో మీ కుటుంబ సభ్యులందరి పేర్లు భక్తితో చదువుతారు.","btn":"సేవలు చూడండి"},"en":{"title":"Sevas for Every Family","line":"Across all seva groups, your whole family is named in every sankalpam.","btn":"Browse All Sevas"},"type":"photo","img":"img/sevas.webp","size":[940,1400]},{"id":"homam","href":"#/sevas/homam","te":{"title":"హోమాలు, యాగాలు","line":"చండీ, మాతంగి, నవగ్రహ హోమాలలో పవిత్ర అగ్నికి ఆహుతులు సమర్పిస్తారు.","btn":"హోమాలు చూడండి"},"en":{"title":"Homams and Yagnas","line":"Sacred offerings placed into the fire with traditional Vedic chants.","btn":"See Homams Page"},"type":"art","img":"img/homam.webp","size":[595,924]},{"id":"abhishekam","href":"#/sevas/abhishekam","te":{"title":"అభిషేకాలు, వ్రతాలు","line":"పాలు, తేనె, జలంతో అభిషేకం; కుటుంబంతో కలిసి చేసే పవిత్ర వ్రతాలు.","btn":"అభిషేకాలు చూడండి"},"en":{"title":"Abhishekams and Vrathams","line":"Sacred baths for the Lord and vows kept together by families.","btn":"See Abhishekams Page"},"type":"photo","img":"img/abhishekam.webp","size":[993,1302]},{"id":"navagraha","href":"#/sevas/graha","te":{"title":"నవగ్రహ, దోష శాంతి","line":"తొమ్మిది గ్రహాల ముందు శాంతి కోసం భక్తితో చేసే ప్రత్యేక ప్రార్థనలు.","btn":"గ్రహ శాంతి సేవలు"},"en":{"title":"Navagraha and Dosha Shanti","line":"Devotional prayers for peace offered before the nine sacred grahas.","btn":"See Graha Sevas"},"type":"art","img":"img/navagraha.webp","size":[601,934]},{"id":"jyotisha","href":"#/guide/jyotisha","te":{"title":"జ్యోతిషం, వాస్తు, రత్నాలు","line":"వెన్నంపల్లి అర్చక కుటుంబం ఇచ్చే సంప్రదాయ జ్యోతిష, వాస్తు, రత్న సలహా.","btn":"సలహాలు చూడండి"},"en":{"title":"Jyotisha, Vastu and Gemstones","line":"Traditional guidance from the Vennampally priests on jyotisha, vastu, and gemstones.","btn":"Open Guidance Page"},"type":"art","img":"img/jyotisha.webp","size":[595,924]},{"id":"festivals","href":"#/festivals","te":{"title":"పండుగలు, గ్రహణ సేవలు","line":"నవరాత్రులు, మహాశివరాత్రి, 2 ఆగస్టు 2027 సూర్య గ్రహణ శాంతి ప్రార్థనలు.","btn":"పండుగలు చూడండి"},"en":{"title":"Festivals and Eclipses","line":"Shyamala Navaratri, Maha Shivaratri, and the 2 August 2027 solar eclipse.","btn":"See Festivals Page"},"type":"art","img":"img/festivals.webp","size":[595,924]},{"id":"members","href":"#/members","te":{"title":"ఐదు దీపాలు, ఐదు సభ్యత్వాలు","line":"బ్రాంజ్, సిల్వర్, గోల్డ్, ప్లాటినం, టైటానియం వార్షిక సభ్యత్వాలు అందుబాటులో ఉన్నాయి.","btn":"సభ్యత్వాలు చూడండి"},"en":{"title":"Five Lamps, Five Memberships","line":"Bronze, Silver, Gold, Platinum, and Titanium annual memberships for your family.","btn":"View Memberships Page"},"type":"art","img":"img/members.webp","size":[864,1152]},{"id":"book","href":"#/sevas","te":{"title":"సేవ మీకు ఎలా చేరుతుంది","line":"","btn":"సేవ ఎంచుకోండి"},"en":{"title":"How a Seva Reaches You","line":"","btn":"Choose a Seva"},"type":"steps","size":[1792,1008],"steps":[{"icon":"gift","te":"సేవ లేదా సభ్యత్వం ఎంచుకోండి","en":"Choose a seva or membership"},{"icon":"note","te":"పేర్లు, గోత్రం పంపండి","en":"Share names and gotra"},{"icon":"check","te":"నిర్ధారణ పొందండి","en":"Receive confirmation"},{"icon":"video","te":"లైవ్ Zoom లేదా ప్రైవేట్ వీడియో; ప్రసాదం","en":"Live Zoom or private video; prasadam"}]},{"id":"family","href":"#/sevas","te":{"title":"దూర ప్రాంత కుటుంబాలకు","line":"భారతదేశంలోనూ, విదేశాలలోనూ ఉన్న కుటుంబాలకు ఆలయ ప్రసాదం భక్తితో పంపుతాం.","btn":"ప్రసాదం వివరాలు"},"en":{"title":"For Families Far Away","line":"We send blessed temple prasadam to families across India and abroad.","btn":"See Prasadam Page"},"type":"art","img":"img/family.webp","size":[595,924]},{"id":"world","href":"#/darshan","te":{"title":"ప్రపంచంలో ఎక్కడి నుంచైనా","line":"ప్రత్యక్ష జూమ్ లేదా ప్రైవేట్ వీడియో ద్వారా మీ కుటుంబ పూజను దర్శించండి.","btn":"లైవ్ దర్శనం"},"en":{"title":"From Anywhere in the World","line":"Join your family puja via live Zoom or receive private video.","btn":"See Live Options"},"type":"art","img":"img/world.webp","size":[864,1152]},{"id":"visit","href":"#/visit","te":{"title":"సందర్శన, సంప్రదింపు","line":"నిశాంత్ శర్మ, ఆలయ ధర్మకర్త (ట్రస్ట్ చైర్మన్), అర్చకులు · +91 90597 04173 · vnvkanth@gmail.com","btn":"ఆలయానికి రండి"},"en":{"title":"Visit and Contact","line":"Nishanth Sharma, Temple Chairman and Priest · +91 90597 04173 · vnvkanth@gmail.com","btn":"Visit Contact Page"},"type":"photo","img":"img/visit.webp","size":[508,677]}];
   const scriptURL = document.currentScript.src;
   const siteRoot = new URL('../', scriptURL);
   const words = {
@@ -110,6 +110,9 @@
     const zoomImage = make('img', 'zoom-image', viewport);
     zoomImage.draggable = false;
 
+    const toran = make('div', 'toran', root);
+    toran.setAttribute('aria-hidden', 'true');
+    for (let i = 0; i < 80; i++) make('s', i % 2 ? 'leaf' : 'bloom', toran);
     for (let i = 0; i < 6; i++) {
       const petal = make('i', 'petal', petals);
       petal.style.setProperty('--ts-x', (8 + i * 16) + '%');
@@ -134,7 +137,7 @@
     const neighbors = new Map();
 
     const t = key => words[lang][key];
-    const imageURL = slide => new URL(typeof slide.img === 'string' ? slide.img : slide.img[lang], scriptURL).href;
+    const imageURL = slide => new URL(!slide.img ? 'img/welcome.webp' : typeof slide.img === 'string' ? slide.img : slide.img[lang], scriptURL).href;
     const localized = (slide, key) => slide[lang]?.[key] ?? slide[key]?.[lang] ?? slide[key] ?? '';
     const wrap = value => (value + slides.length) % slides.length;
 
@@ -212,33 +215,84 @@
       }
 
       const poster = slide.type === 'poster';
-      current.classList.toggle('ts-poster', poster);
-      const figure = make('figure', 'figure', current);
-      const frame = poster
-        ? button(figure, 'frame', '', () => showViewer(frame))
-        : make('div', 'frame', figure);
-      if (poster) {
-        frame.classList.add('ts-frame-button');
-        label(frame, localized(slide, 'title') + ' · ' + t('enlarge'));
-      }
-      const src = imageURL(slide);
-      const picture = make('img', 'picture', frame);
-      picture.alt = localized(slide, 'alt') || localized(slide, 'title');
-      picture.draggable = false;
-      picture.fetchPriority = 'high';
-      picture.src = src;
-      const backdrop = make('img', 'back', null);
-      backdrop.alt = '';
-      backdrop.setAttribute('aria-hidden', 'true');
-      backdrop.src = src;
-      frame.prepend(backdrop);
-      if (poster || slide.type === 'art') make('figcaption', 'caption', figure, t(poster ? 'enlarge' : 'art'));
+      current.classList.add('ts-t-' + (slide.type === 'art' || slide.type === 'photo' ? 'arch' : slide.type));
+      const url = src => new URL(src, scriptURL).href;
+      const archOf = (parent, src, alt) => {
+        const altar = make('div', 'altar', parent);
+        make('i', 'halo', altar).setAttribute('aria-hidden', 'true');
+        const frame = make('div', 'frame', altar);
+        const arch = make('div', 'arch', frame);
+        const picture = make('img', 'picture', arch);
+        picture.alt = alt;
+        picture.draggable = false;
+        picture.fetchPriority = 'high';
+        picture.src = url(src);
+        return altar;
+      };
+      const lampOf = parent => {
+        const lamp = make('div', 'deepam', parent);
+        lamp.setAttribute('aria-hidden', 'true');
+        make('i', 'flame', lamp);
+        make('i', 'stem', lamp);
+        return lamp;
+      };
 
       const panel = make('div', 'panel', current);
-      make('div', 'ornament', panel, '✦ ❋ ✦').setAttribute('aria-hidden', 'true');
       make('h1', 'title', panel, localized(slide, 'title'));
-      make('p', 'line', panel, localized(slide, 'line'));
+      if (localized(slide, 'line')) make('p', 'line', panel, localized(slide, 'line'));
       const link = make('a', 'cta', panel, localized(slide, 'btn'));
+
+      let frame;
+      if (poster) {
+        const figure = make('figure', 'figure', current);
+        frame = button(figure, 'poster-frame', '', () => showViewer(frame));
+        label(frame, localized(slide, 'title') + ' · ' + t('enlarge'));
+        const picture = make('img', 'picture', frame);
+        picture.alt = localized(slide, 'title');
+        picture.draggable = false;
+        picture.src = imageURL(slide);
+        make('figcaption', 'caption', figure, t('enlarge'));
+      } else if (slide.type === 'steps') {
+        const list = make('ol', 'steps', current);
+        const icons = {
+          gift: 'M4 11h16v10H4zM2 7h20v4H2zM12 7v14M12 7C9 7 6 6 7 4s4-1 5 3c1-4 4-5 5-3s-2 3-5 3',
+          note: 'M6 4h12v17H6zM9 2h6v4H9zM9 11h6M9 15h6',
+          check: 'M12 2l8 3v6c0 5-3.500 9-8 11-4.500-2-8-6-8-11V5zM8 12l3 3 5-6',
+          video: 'M3 6h12v12H3zM15 10l6-4v12l-6-4z'
+        };
+        slide.steps.forEach((step, i) => {
+          const item = make('li', 'step', list);
+          make('b', 'number', item, String(i + 1));
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          svg.setAttribute('aria-hidden', 'true');
+          const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+          path.setAttribute('d', icons[step.icon]);
+          svg.append(path);
+          item.append(svg);
+          make('span', 'step-text', item, step[lang]);
+        });
+      } else if (slide.type === 'duo') {
+        const pair = make('div', 'pair', current);
+        slide.people.forEach(person => {
+          const figure = make('figure', 'person', pair);
+          archOf(figure, person.img, person[lang]);
+          const caption = make('figcaption', 'who', figure);
+          make('b', 'name', caption, person[lang]);
+          make('span', 'role', caption, person[lang === 'te' ? 'rte' : 'ren']);
+        });
+      } else {
+        const figure = make('figure', 'figure', current);
+        const box = make('div', 'shrine', figure);
+        lampOf(box);
+        const altar = archOf(box, slide.img, localized(slide, 'title'));
+        altar.querySelector('.ts-arch').style.aspectRatio = String(Math.min(.8, Math.max(.67, slide.size[0] / slide.size[1])));
+        lampOf(box);
+        if (slide.type === 'art') make('figcaption', 'caption', figure, t('art'));
+      }
+
+      if (slide.type === 'duo' || slide.type === 'steps') current.append(link);
+
       link.href = new URL(slide.href, siteRoot);
       link.addEventListener('click', event => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
@@ -250,11 +304,6 @@
         try { close(); } finally { location.assign(url); }
       });
 
-      const lamps = make('div', 'lamps', panel);
-      lamps.setAttribute('aria-hidden', 'true');
-      for (let i = 0; i < 7; i++) {
-        make('i', 'lamp', lamps).style.setProperty('--ts-delay', (i * 150) + 'ms');
-      }
       stage.scrollTop = 0;
       shareField.hidden = true;
       status.textContent = t('slide') + ' ' + (index + 1) + ' / ' + slides.length + ' · ' + localized(slide, 'title');
