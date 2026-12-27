@@ -106,5 +106,5 @@ return `<svg class="${v}" viewBox="0 0 100 100"><path class="land" d="${P4}"/><t
 addEventListener('hashchange',go);go();
 $('.header .search').onsubmit=e=>{e.preventDefault();const q=e.target.querySelector('input').value;const run=()=>{const i=$('#qs');i.value=q;i.dispatchEvent(new Event('input'));i.scrollIntoView({block:'center'})};if(location.hash==='#/rules')run();else{location.hash='#/rules';setTimeout(run,80)}};
 d.addEventListener('click',e=>{const t=e.target.closest('[data-tab]');if(t){const w=t.closest('.tabs');w.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b===t));w.querySelectorAll('[data-pane]').forEach(x=>x.hidden=x.dataset.pane!==t.dataset.tab)}
-const l=e.target.closest('[data-setlang]');if(l)localStorage.vlang=l.dataset.setlang});if(localStorage.vlang)setLang(localStorage.vlang);
+const l=e.target.closest('[data-setlang]');if(l)try{localStorage.setItem('rs-lang',l.dataset.setlang)}catch{}});{let v;try{v=localStorage.getItem('rs-lang')}catch{}const q=new URLSearchParams(location.search).get('lang');if(q==='te'||q==='en'){v=q;try{localStorage.setItem('rs-lang',q)}catch{}}if(v)setLang(v)}
 })();

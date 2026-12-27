@@ -89,6 +89,6 @@ services:()=>({html:back()+banner('m_kalasham','సేవలు, సంప్ర
 };
 function go(){const [_,p='',a,b]=location.hash.split('/');const f=pages[p]||pages[''];books=[];const r=f(a,b);main.innerHTML=`<div class="vw">${r.html}${contact()}</div>`;r.init&&r.init();openBooks();if(!(p==='dosha'&&b!=null))scrollTo(0,0)}
 addEventListener('hashchange',go);go();
-d.addEventListener('click',e=>{const l=e.target.closest('[data-setlang]');if(l)localStorage.vlang=l.dataset.setlang});if(localStorage.vlang)setLang(localStorage.vlang);
+d.addEventListener('click',e=>{const l=e.target.closest('[data-setlang]');if(l)try{localStorage.setItem('rs-lang',l.dataset.setlang)}catch{}});{let v;try{v=localStorage.getItem('rs-lang')}catch{}const q=new URLSearchParams(location.search).get('lang');if(q==='te'||q==='en'){v=q;try{localStorage.setItem('rs-lang',q)}catch{}}if(v)setLang(v)}
 const sf=$('.header .search');if(sf)sf.onsubmit=e=>{e.preventDefault();const q=e.target.querySelector('input').value.trim().toLowerCase();if(!q)return;const has=o=>(o.te+' '+o.en).toLowerCase().includes(q);let i=PL.findIndex(has);if(i>=0)return location.hash='#/planet/'+i;i=R.findIndex(has);if(i>=0)return location.hash='#/rashi/'+i;i=N.findIndex(s=>has(s.name));if(i>=0)return location.hash='#/stars/'+i;const x=DOORS.find(x=>(x[2]+' '+x[3]).toLowerCase().includes(q));location.hash=x?'#/'+x[0]:'#/basics'};
 })();
