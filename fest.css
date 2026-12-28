@@ -395,3 +395,7 @@ input,.search input,.nli input,.namefield input{font-size:max(16px,1.14rem)}
 }
 @media(max-width:899px){div.tile p{display:block}}
 @media(max-width:899px){.brandrow{padding-top:6px}}
+/* paintings */
+.paint figure{max-width:360px;margin:0 auto;text-align:center}
+.paint img{display:block;width:100%;height:auto;aspect-ratio:3/4;border-radius:12px;box-shadow:0 0 0 4px #fffaf0,0 0 0 8px #b8862b,0 14px 30px 6px #0000002b}
+.paint figcaption{display:grid;gap:4px;margin-top:20px}.paint figcaption b{font:400 1.5rem/1.35 var(--title)}.paint figcaption small{opacity:.75}
